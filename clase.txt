@@ -1,0 +1,26 @@
+alejandro.pedrique@gmail.com;
+blackdragon70002000@gmail.com;
+jdfranquiz@gmail.com;
+wmervc@gmail.com;
+ronaldmf4@gmail.com;
+hernantc2005@gmail.com;
+manuel8a73@gmail.com;
+
+Henry Duque
+henry@uneweb.edu.ve
+Ing. en Informática
+
+
+https://developer.mozilla.org/es/docs/Web/HTML
+
+https://developer.mozilla.org/es/docs/Web/CSS
+
+https://developer.mozilla.org/es/docs/Web/JavaScript
+
+echo "# CLASE_2026_06_17" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/UnewebInstituto/CLASE_2026_06_17.git
+git push -u origin main
